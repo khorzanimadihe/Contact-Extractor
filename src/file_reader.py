@@ -1,6 +1,9 @@
 import os
 
 def open_file(file_path):
+    if not file_path.strip():
+        print("File name cannot be empty")
+        return None
     try:
         if os.path.exists(file_path):
             path = file_path
