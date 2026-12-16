@@ -1,5 +1,5 @@
 import unittest
-from src import main , file_reader , extractor
+from src import main
 from unittest.mock import patch
 from src.report import show
 class TestMain(unittest.TestCase):

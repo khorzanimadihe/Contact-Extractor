@@ -30,6 +30,6 @@ class TestFileReader(unittest.TestCase):
     def test_read_no_contacts_file(self):
         result = open_file("no_contacts.txt")
         self.assertEqual(result, "hello")
-        
+
         
 

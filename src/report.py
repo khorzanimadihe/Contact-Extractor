@@ -20,7 +20,4 @@ def show(emails, phones):
           "Phone numbers found: ", count_phone(phones))
     list_phone(phones)
 
-    
-
-
 
