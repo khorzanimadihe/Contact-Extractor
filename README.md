@@ -1,5 +1,5 @@
 # Contact-Extractor
-
+![Contact Extractor Project Cover](assets/project-cover.png)
 This project was developed as the final project of the AIM Academy Summer Bootcamp, instructed by [Daniyal Iranmehr](https://github.com/Daniyaliranmehr). It was completed in collaboration with [Madihe Khorzani](https://github.com/khorzanimadihe) and [Fateme Khodabakhshi](https://github.com/fateme-khodabakhshi).
 
 ## Project Introduction
