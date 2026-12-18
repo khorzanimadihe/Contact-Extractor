@@ -12,7 +12,7 @@ class TestExcelHandler(unittest.TestCase):
 
     def test_save_excel(self):
         emails = ["ali@gmail.com"]
-        phones = ["876543"]
+        phones = ["09123456789"]
 
         result = save(emails, phones)
 
@@ -30,7 +30,7 @@ class TestExcelHandler(unittest.TestCase):
         self.assertEqual(sheet["B2"].value, "ali@gmail.com")
 
         self.assertEqual(sheet["A3"].value, "Phone")
-        self.assertEqual(sheet["B3"].value, "876543")
+        self.assertEqual(sheet["B3"].value, "09123456789")
 
         workbook.close()
 

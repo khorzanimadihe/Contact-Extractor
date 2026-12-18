@@ -23,6 +23,7 @@ class TestFileCleaner(unittest.TestCase):
 
         self.assertNotIn("ali@gmail.com", text)
         self.assertNotIn("09123456789", text)
+        self.assertNotIn("Email: phone: ", text)
 
     def test_wrong_file_path(self):
         result = clean_file("wrong.txt", [], [])

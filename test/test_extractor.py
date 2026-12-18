@@ -18,9 +18,9 @@ class TestExtractor(unittest.TestCase):
         self.assertEqual(result, [])
 
     def test_ext_phone(self):
-        text="My phone is 4578342098"
-        result=ext_phone(text)
-        self.assertEqual(result, ["4578342098"])
+        text = "My phone is 09123456789"
+        result = ext_phone(text)
+        self.assertEqual(result, ["09123456789"])
 
     def test_no_phone(self):
         text = "Hello world" 

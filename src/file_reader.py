@@ -1,5 +1,4 @@
 import os
-
 def open_file(file_path):
     if not file_path.strip():
         print("File name cannot be empty")
@@ -13,5 +12,8 @@ def open_file(file_path):
             content = file.read()
             return content
     except FileNotFoundError:
-        print("this file doesn't exists.")
+        print("Error! File not found.please check the file name or path.")
+        return None
+    except(PermissionError, IsADirectoryError):
+        print("Error! File cannot be read.please check the file name or path. ")
         return None
